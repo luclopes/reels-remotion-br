@@ -1,0 +1,16 @@
+name: Defeito
+description: O vídeo não saiu, ou saiu errado
+body:
+  - type: textarea
+    id: aconteceu
+    attributes: { label: O que aconteceu, description: "Cole a mensagem que apareceu, se houver." }
+    validations: { required: true }
+  - type: textarea
+    id: reel
+    attributes: { label: O seu reel.json, render: json }
+  - type: textarea
+    id: legenda
+    attributes: { label: O trecho da legenda, render: text }
+  - type: input
+    id: sistema
+    attributes: { label: Sistema e versão do Node, placeholder: "Windows 11, Node 24" }
