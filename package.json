@@ -1,0 +1,46 @@
+{
+  "name": "reels-remotion-br",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modelo Remotion de vídeo vertical com título fixo e legenda frase a frase.",
+  "license": "MIT",
+  "author": "Lucas Mateus Lopes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luclopes/reels-remotion-br.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "estudio": "remotion studio",
+    "video": "node src/fazer.ts",
+    "tipos": "tsc",
+    "test": "node --test --test-concurrency=1 testes/*.test.ts",
+    "sabotagem": "node testes/sabotagem.ts"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/fonts": "4.0.553",
+    "@remotion/layout-utils": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "mediabunny": "1.66.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "@types/node": "22.20.8",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.3.4",
+    "pngjs": "7.0.0",
+    "typescript": "7.1.2"
+  },
+  "overrides": {
+    "ws": "8.23.4"
+  }
+}
